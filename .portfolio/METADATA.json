@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0",
+  "repository": {
+    "name": "demo-fotocermica-armar",
+    "url": "https://github.com/mkokol-cc/demo-fotocermica-armar",
+    "visibility": "PUBLIC",
+    "type": "other",
+    "status": "activo/reciente",
+    "is_demo": true,
+    "created_at": "2026-07-08",
+    "last_activity": "2026-07-08",
+    "default_branch": "main"
+  },
+  "technical": {
+    "languages": [
+      "HTML"
+    ],
+    "frameworks": [],
+    "libraries": [],
+    "databases": [],
+    "architecture": [],
+    "integrations": [],
+    "infrastructure": [],
+    "testing_tools": [],
+    "capabilities": []
+  },
+  "functional": {
+    "domain": "demo/prototipo comercial",
+    "main_objective": "Proyecto other en dominio demo/prototipo comercial (objetivo inferido).",
+    "implemented_features": [
+      "Integración con WooCommerce API (indicios en código)",
+      "Generación/exportación de PDF (indicio)",
+      "Manejo de archivos/uploads (indicio)"
+    ],
+    "partial_features": [
+      "Cobertura de tests automatizados",
+      "Pipeline CI/CD"
+    ],
+    "planned_features": []
+  },
+  "evaluation": {
+    "technical_complexity": 2,
+    "implementation_depth": 2,
+    "technical_quality": 3,
+    "professional_relevance": 3,
+    "portfolio_potential": 2,
+    "documentation_quality": 4,
+    "confidence": 6
+  },
+  "professional_profiles": [
+    "Software Developer (perfil a confirmar)"
+  ],
+  "limitations": [
+    "README ausente o mínimo: reduce contexto funcional declarativo.",
+    "No se detectaron pruebas automatizadas en los archivos inspeccionados.",
+    "No se observó configuración de CI/CD en los archivos inspeccionados."
+  ],
+  "analysis": {
+    "date": "2026-12-09",
+    "version": 1,
+    "completeness": "baja (inspección parcial por límites de tamaño/API)",
+    "files_inspected": 1,
+    "files_total": 1
+  }
+}
